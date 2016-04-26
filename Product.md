@@ -13,7 +13,6 @@ Following is a sample request of Create product.
 
 >
 
- {
      "applicationId":"APP_000027", 
 
      "password":"10d8769c825f4aad0c511dfe3de3f121", 
@@ -21,4 +20,3 @@ Following is a sample request of Create product.
      "message":"Sample Message", 
 
      "destinationAddresses":["tel:8801812345678"] 
-}
