@@ -82,35 +82,15 @@ Following is the sample of responses
 
     { 
 
-        "statusCode":"S1000", 
-
-        "requestId":"101307311109540017", 
-
-        "statusDetail":"Request was successfully processed", 
-
-        "destinationResponses":[{"statusCode":"S1000", 
-
-        "timeStamp":"20130731110954", 
-
-        "address":"tel: 8801812345677", 
-
-        "statusDetail":"Request was successfully processed", 
-
-        "messageId":"101307311109540017"}], 
-
-        "version":"1.0" 
+        "message":"product created successfully"
 
     }
 
 Following are the Response parameters of Send service.
 
-| Parameter Name        | Description           | Type  | Mandatory / Optional        |
-| ------------- |:-------------:| -----:| -----:|
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-
+| Parameter Name        | Description           | Type  |
+| ------------- |:-------------:| -----:|
+| message      | status message of response | String |
 
 # 2) Update Product
 This is used to update any product of shobkichu.com you own using a HTTP based API. 
