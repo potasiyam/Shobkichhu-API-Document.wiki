@@ -6,34 +6,66 @@ This is used to create a new product to shobkichu.com using a HTTP based API. Yo
     POST
 
 ### URI
-    /product/create
+    /product
 
 ### Sample Request
 Following is a sample request of Create product.
 
 
     {
+        "name"				:	"Apple iPhone 6 - Unlocked (Gold) ,16GB"",
 
-     "applicationId":"APP_000027", 
+         "description"		:	"A4.7-inch (diagonal) LED-backlit widescreen Multi-Touch display with IPS technology
+								New 8-megapixel iSight camera with 1.5µ pixels
+								A8 chip with 64-bit architecture. M8 motion coprocessor
+								1080p HD video recording (30 fps or 60 fps)
+								Unlocked cell phones are compatible with GSM carriers like AT&T and T-Mobile as well as with GSM SIM cards (e.g. H20 and select prepaid carriers). Unlocked cell phones will not work with CDMA Carriers like Sprint, Verizon, Boost or Virgin.",
 
-     "password":"10d8769c825f4aad0c511dfe3de3f121", 
+ 		"price"				:	44720,
 
-     "message":"Sample Message", 
+ 		"quantity"			:	7,
 
-     "destinationAddresses":["tel:8801812345678"] 
+ 		"weight"			:	300,
 
-    }
+ 		"weight_unit"		:	"GM",
+
+ 		"colors"			:	[1,2,3],
+
+ 		"sizes"				:	[1,2,3],
+
+ 		"locations"			:	[1,2,3],
+
+ 		"categories"		:	[1,2,3],
+
+ 		"images""			:	["http://ecx.images-amazon.com/images/I/618opfUobFL._SL1024_.jpg"
+ 								,"http://ecx.images-amazon.com/images/I/61jg6Pe854L._SL1024_.jpg"],
+
+ 		"condition_type"	:	"new",
+
+ 		"site_id""			:	1,
+
+ 		"brand"				:	1,
+	}
 
 Following are the Request parameters of Create Product.
 
 
-| Parameter Name        | Description           | Type  | Mandatory / Optional        |
-| ------------- |:-------------:| -----:| -----:|
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-
+| Parameter Name        | Description           | Type  | Mandatory / Optional        | Options        |
+| ------------- |-------------| :-----: | -----:|:-----|
+| name      | Name of the product | String | Mandatory | N/A |
+| description      | Description of the product | String | Mandatory | N/A |
+| price      | Product Price in bdt | double | Mandatory | N/A |
+| quantity      | Available stock | int | Mandatory | N/A |
+| weight      | Weight of the product with packaging | int | Mandatory | N/A |
+| weight_unit      | Unit of the weight | string | Mandatory | KG, GM |
+| colors      | Color's id of shobkichhu.com, color ids' are available at color api | array of integers | Mandatory | N/A |
+| sizes      | size's id of shobkichhu.com, sizes ids' are available at size api | array of integers | Mandatory | N/A |
+| locations      | locations id of shobkichhu.com, locations ids' are available at locations api | array of integers | Mandatory | N/A |
+| categories      | id of category of shobkichhu.com, ids' are available at category api | integer | Mandatory | N/A |
+| images      | Image url of products | array of strings | Mandatory | upto 4 images |
+| condition_type      | Product Conditions | string | Mandatory | new, used |
+| brand      | id of brand from shobkichhu.com. Brands lists are available at Brand API | String | Optional | N/A |
+| site_id      | Your website id, retrive the site id from admin.shobkichhu.com admin-debug.shobkichhu.com for development | int | Mandatory | N/A |
 
 ### Responses
 
@@ -69,5 +101,4 @@ Following are the Response parameters of Send service.
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
-
 
