@@ -4,19 +4,21 @@
     GET
 
 ### URI
-    /categories
+    /category
 
 ### Input 
+    N/A
 
 ### Response
+All category list as json Object
 
-# 1) Get category
+# 1) Get category child
 
 ### Method
     GET
 
 ### URI
-    /categories
+    /categories/{category_ID}
 
 ### Input 
 
