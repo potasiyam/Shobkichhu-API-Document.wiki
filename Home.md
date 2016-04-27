@@ -3,7 +3,7 @@ Welcome to shobkichhu.com api service. This is a RESTful API service to serve di
 This api documentation includes the following api's
 
 * [Product](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Product)
-* Product Category
+* [Product Category](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Product-Category)
 * Product Brand
 * Product Color
 * Service
