@@ -1,6 +1,6 @@
 # Product API
 ## 1) Create New Product
-This is used to create a new product to shobkichu.com using a HTTP based API. You can upload a product from your website to shobkichhu.com
+This is used to create a new product to shobkichu.com using a HTTP based API. You can also upload a product from your website to shobkichhu.com
 
 ### Method
     POST
@@ -97,6 +97,52 @@ Following are the Response parameters of Send service.
 
 | Parameter Name        | Description           | Type  | Mandatory / Optional        |
 | ------------- |:-------------:| -----:| -----:|
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+
+
+# 2) Update Product
+This is used to update any product of shobkichu.com you own using a HTTP based API. 
+
+### Method
+    POST
+### URI
+    /product/update/{product_ID}
+
+### Sample Request
+Following is a sample request of update product.
+    {
+     
+        "product_ID" : 12
+        "stock"      : 32
+
+    }
+
+Following are the Input parameters of Send service.
+
+| Parameter Name        | Description           | Type  | Mandatory / Optional        |
+| ------------- |-------------| -----:| -----:|
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+| applicationId      | Application ID as given when provisioned | String | Mandatory |
+
+### Sample Response
+Following is a sample request of update product.
+
+    {
+     
+        "product_ID" : 12
+        "stock"      : 32
+
+    }
+
+Following are the Input parameters of Send service.
+
+| Parameter Name        | Description           | Type  | Mandatory / Optional        |
+| ------------- |-------------| -----:| -----:|
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
