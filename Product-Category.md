@@ -22,4 +22,10 @@ All category list as json Object
 
 ### Input 
 
+| Parameter Name        | Description           | Type  | Mandatory / Optional        | Options        |
+| ------------- |-------------| :-----: | -----:|:-----|
+| category_ID      | id of the category | int | Mandatory | N/A |
+
 ### Response
+
+List of the child categories
