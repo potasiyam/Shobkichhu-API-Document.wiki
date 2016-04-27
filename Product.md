@@ -45,6 +45,7 @@ Following is a sample request of Create product.
  		"site_id""			:	1,
 
  		"brand"				:	1,
+ 		"product_url"		        :	"https://chorki.com",
 	}
 
 Following are the Request parameters of Create Product.
@@ -55,16 +56,22 @@ Following are the Request parameters of Create Product.
 | name      | Name of the product | String | Mandatory | N/A |
 | description      | Description of the product | String | Mandatory | N/A |
 | price      | Product Price in bdt | double | Mandatory | N/A |
-| quantity      | Available stock | int | Mandatory | N/A |
-| weight      | Weight of the product with packaging | int | Mandatory | N/A |
-| weight_unit      | Unit of the weight | string | Mandatory | KG, GM |
-| colors      | Color's id of shobkichhu.com, color ids' are available at color api | array of integers | Mandatory | N/A |
-| sizes      | size's id of shobkichhu.com, sizes ids' are available at size api | array of integers | Mandatory | N/A |
+| discount      | Discount Amount bdt | double | Optional | N/A |
+| list_price      | Real Price (without discount) | double | Optional | N/A |
+| quantity      | Available stock | int | Optional | N/A |
+| min_order_quantity      | Minimum quantity of order | int | Optional | N/A |
+| weight      | Weight of the product with packaging | int | Optional | N/A |
+| weight_unit      | Unit of the weight | string | Optional | GM,KG,LB,OZ |
+| dimension      | dimension of the product with packaging | string | optional | N/A |
+| dimension_unit      | Unit of the dimension | string | optional | MM,CM,IN,FT,M |
+| colors      | Color's id of shobkichhu.com, color ids' are available at color api | array of integers | Optional | N/A |
+| sizes      | size's id of shobkichhu.com, sizes ids' are available at size api | array of integers | Optional | N/A |
 | locations      | locations id of shobkichhu.com, locations ids' are available at locations api | array of integers | Mandatory | N/A |
-| categories      | id of category of shobkichhu.com, ids' are available at category api | integer | Mandatory | N/A |
+| category      | id of category of shobkichhu.com, ids' are available at category api | integer | Mandatory | N/A |
 | images      | Image url of products | array of strings | Mandatory | upto 4 images |
-| condition_type      | Product Conditions | string | Mandatory | new, used |
+| condition_type      | Product Conditions | string | Mandatory | new,refurbished,used,mint |
 | brand      | id of brand from shobkichhu.com. Brands lists are available at Brand API | String | Optional | N/A |
+| product_url      | Url of the product, where it will land when customer click on buy button | String | Optional | N/A |
 | site_id      | Your website id, retrive the site id from admin.shobkichhu.com admin-debug.shobkichhu.com for development | int | Mandatory | N/A |
 
 ### Responses
@@ -148,4 +155,3 @@ Following are the Input parameters of Send service.
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
 | applicationId      | Application ID as given when provisioned | String | Mandatory |
-
