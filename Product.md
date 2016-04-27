@@ -6,7 +6,7 @@ This is used to create a new product to shobkichu.com using a HTTP based API. Yo
     POST
 
 ### URI
-    /product
+    /products
 
 ### Sample Request
 Following is a sample request of Create product.
