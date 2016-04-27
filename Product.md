@@ -113,6 +113,7 @@ This is used to update any product of shobkichu.com you own using a HTTP based A
 
 ### Sample Request
 Following is a sample request of update product.
+
     {
      
         "product_ID" : 12
