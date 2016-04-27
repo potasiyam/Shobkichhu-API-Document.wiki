@@ -71,6 +71,8 @@ Following are the Request parameters of Create Product.
 | images      | Image url of products | array of strings | Mandatory | upto 4 images |
 | condition_type      | Product Conditions | string | Mandatory | new,refurbished,used,mint |
 | brand      | id of brand from shobkichhu.com. Brands lists are available at Brand API | String | Optional | N/A |
+| sku      | SKU of the product | array of strings | Optional | N/A |
+| isbn      | ISBN no for book if available | array of strings | Optional | N/A |
 | product_url      | Url of the product, where it will land when customer click on buy button | String | Optional | N/A |
 | site_id      | Your website id, retrive the site id from admin.shobkichhu.com admin-debug.shobkichhu.com for development | int | Mandatory | N/A |
 
