@@ -307,3 +307,23 @@ Following are the Input parameters of Send service.
 | isbn      | ISBN no for book if available | array of strings | Optional | N/A |
 | product_url      | Url of the product, where it will land when customer click on buy button | String | Optional | N/A |
 | site_id      | Your website id, retrive the site id from admin.shobkichhu.com admin-debug.shobkichhu.com for development | int | Mandatory | N/A |
+
+
+# 5) Get product
+This is used to get all products of shobkichu.com you own using REST API. 
+
+### Method
+    GET
+### URI
+    /sites/{site_ID}/products/{product_ID}
+
+Following are the Input parameters of get all products.
+
+| Parameter Name        | Description           | Type  | Mandatory / Optional        |
+| ------------- |-------------| -----:| -----:|
+| site_ID      | Your website ID | int | Mandatory |
+| product_ID      | Your desired product id | int | Mandatory |
+
+
+###  Response
+single Product as json Object
