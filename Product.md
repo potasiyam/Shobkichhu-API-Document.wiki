@@ -143,47 +143,17 @@ Following are the Input parameters of Send service.
 This is used to delete any product of shobkichu.com you own using a HTTP based API. 
 
 ### Method
-    POST
+    DELETE
 ### URI
-    /product/update/{product_ID}
-
-### Sample Request
-Following is a sample request of update product.
-
-    {
-     
-        "product_ID" : 12
-        "stock"      : 32
-
-    }
-
-Following are the Input parameters of Send service.
-
-| Parameter Name        | Description           | Type  | Mandatory / Optional        |
-| ------------- |-------------| -----:| -----:|
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
+    /product/{product_ID}
 
 ### Sample Response
 Following is a sample request of update product.
 
     {
-     
-        "product_ID" : 12
-        "stock"      : 32
-
+        "message" : "Product Successfully Deleted"
     }
 
-Following are the Input parameters of Send service.
-
-| Parameter Name        | Description           | Type  | Mandatory / Optional        |
-| ------------- |-------------| -----:| -----:|
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
 
 # 4) Publish Product
 This is used to update any product of shobkichu.com you own using a HTTP based API. 
