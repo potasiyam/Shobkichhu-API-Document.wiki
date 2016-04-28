@@ -1,5 +1,5 @@
 Welcome to shobkichhu.com api service. This is a RESTful API service to serve different purpose shobkichhu.com.
-`document version: 0.12a`
+
 This api documentation includes the following api's
 
 * [Product](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Product)
@@ -26,3 +26,7 @@ This api documentation includes the following api's
 
 ### URI
     http://api-debug.shobkichhu.com/api
+
+
+
+`document version: 0.12a`
