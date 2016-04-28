@@ -1,5 +1,7 @@
 # Getting Started
-To get started with ShobKichhu you will need to login with your phone number and password. ShobKichhu works with JSON Web Token (JWT) based authentication. After a successful login you will be provided with a token which is a JSON Web Token, which you have to use as 'Authorization' header for the next API call that requires authentication. The 'Authorization' header will be like following-
+To get started with ShobKichhu you will need to login with your phone number and password which is provided from ShobKichu. If you do not have the credentials you can request for your account by sending an email with your details to tanbin.siyam@chorki.com.
+
+ShobKichhu works with JSON Web Token (JWT) based authentication. After a successful login with your phone number and passowrd you will be provided with a token which is a JSON Web Token, which you have to use as 'Authorization' header for the next API call that requires authentication. The 'Authorization' header will be like following-
 
     Authorization : Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEsImlzcyI6I...
 
