@@ -25,4 +25,4 @@ This api documentation includes the following api's
 ## Development Interface
 
 ### URI
-    http://api-debug.shobkichhu.com
+    http://api-debug.shobkichhu.com/api
