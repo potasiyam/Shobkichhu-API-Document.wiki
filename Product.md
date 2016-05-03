@@ -6,7 +6,7 @@ This is used to create a new product to shobkichu.com using a HTTP based API. Yo
     POST
 
 ### URI
-    /products
+    /sites/{site_ID}/products
 
 ### Sample Request
 Following is a sample request of Create product.
@@ -96,9 +96,9 @@ Following are the Response parameters of Send service.
 This is used to update any product of shobkichu.com you own using a HTTP based API. 
 
 ### Method
-    POST
+    PUT
 ### URI
-    /product/update/{product_ID}
+    /product/{product_ID}
 
 ### Sample Request
 Following is a sample request of update product.
@@ -133,10 +133,7 @@ Following are the Input parameters of Send service.
 
 | Parameter Name        | Description           | Type  | Mandatory / Optional        |
 | ------------- |-------------| -----:| -----:|
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
-| applicationId      | Application ID as given when provisioned | String | Mandatory |
+
 
 
 # 3) Delete Product
@@ -159,9 +156,9 @@ Following is a sample request of update product.
 This is used to update any product of shobkichu.com you own using a HTTP based API. 
 
 ### Method
-    POST
+    PUT
 ### URI
-    /product/publish/{product_ID}
+    /publish-product/{product_ID}
 
 ### Sample Request
 Following is a sample request of update product.
@@ -198,9 +195,9 @@ Following are the Input parameters of Send service.
 This is used to update any product of shobkichu.com you own using a HTTP based API. 
 
 ### Method
-    POST
+    PUT
 ### URI
-    /product/unpublish/{product_ID}
+    /unpublish-product/{product_ID}
 
 ### Sample Request
 Following is a sample request of unpublish product.
