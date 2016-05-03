@@ -4,7 +4,7 @@
     GET
 
 ### URI
-    /category
+    /category/products
 
 ### Input 
     N/A
