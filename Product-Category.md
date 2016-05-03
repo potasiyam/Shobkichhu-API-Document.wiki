@@ -4,7 +4,7 @@
     GET
 
 ### URI
-    /category/products
+    /categories/products
 
 ### Input 
     N/A
@@ -18,7 +18,7 @@ All category list as json Object
     GET
 
 ### URI
-    /categories/{category_ID}
+    /categories/products/{category_ID}
 
 ### Input 
 
