@@ -19,8 +19,9 @@ This api documentation includes the following api's
     PUT
 
 ### API credentials
-    username: registered user name of shobkichhu.com
-    API KEY: please contact api@shobkichhu.com for api key instruction. Or you can collect you api key from shobkichhu merchant panel
+    phone: 0171XXXXXXX
+    password: XXXXXXXX
+Please contact api@shobkichhu.com for username & password.
 
 ## Development Interface
 
