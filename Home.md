@@ -4,10 +4,10 @@ This api documentation includes the following api's
 
 * [Product](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Product)
 * [Product Category](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Product-Category)
-* Product Brand
-* Product Color
-* Service
-* Service Category
+* [Product Brand](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Product-Brands)
+* [Product Color](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Product-Colors)
+* [Service](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Service)
+* [Service Category](https://github.com/potasiyam/Shobkichhu-API-Document/wiki/Service-Category)
 
 
 ### API URI
