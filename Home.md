@@ -17,6 +17,7 @@ This api documentation includes the following api's
     GET
     POST
     PUT
+    DELETE
 
 ### API credentials
     phone: 0171XXXXXXX
