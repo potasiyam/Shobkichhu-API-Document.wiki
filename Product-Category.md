@@ -4,28 +4,18 @@
     GET
 
 ### URI
-    /categories/products
+     /shipping-locations
 
 ### Input 
     N/A
 
 ### Response
-All category list as json Object
+     {
+     
+          "location_id": location id,
 
-# 1) Get category child
+          "name": location name
 
-### Method
-    GET
+     }
 
-### URI
-    /categories/products/{category_ID}
-
-### Input 
-
-| Parameter Name        | Description           | Type  | Mandatory / Optional        | Options        |
-| ------------- |-------------| :-----: | -----:|:-----|
-| category_ID      | id of the category | int | Mandatory | N/A |
-
-### Response
-
-List of the child categories
+All location as json Object
