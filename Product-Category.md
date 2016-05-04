@@ -4,18 +4,26 @@
     GET
 
 ### URI
-     /shipping-locations
+     /categories/parent
 
 ### Input 
     N/A
 
 ### Response
-     {
-     
-          "location_id": location id,
 
-          "name": location name
+All parentcategory as json Object
 
-     }
+# 2) Get all category
 
-All location as json Object
+### Method
+    GET
+
+### URI
+     /categories/{parentId}
+
+### Input 
+    parent Id : Int
+
+### Response
+
+All child category as json Object
