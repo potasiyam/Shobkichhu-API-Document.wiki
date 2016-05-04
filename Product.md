@@ -35,7 +35,7 @@ Following is a sample request of Create product.
 
  		"locations"			:	[1,2,3],
 
- 		"categories"		:	[1,2,3],
+ 		"category"		:	1,
 
  		"images""			:	["http://ecx.images-amazon.com/images/I/618opfUobFL._SL1024_.jpg"
  								,"http://ecx.images-amazon.com/images/I/61jg6Pe854L._SL1024_.jpg"],
