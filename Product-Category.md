@@ -22,7 +22,12 @@ All parentcategory as json Object
      /categories/{parentId}
 
 ### Input 
-    parent Id : Int
+    N/A
+
+| Parameter Name        | Description           | Type  |
+| ------------- |:-------------:| -----:|
+| message      | status message of response | String |
+| parentId      | Category Id of parent | int |
 
 ### Response
 
