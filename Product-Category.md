@@ -4,14 +4,14 @@
     GET
 
 ### URI
-     /categories/parent
+     /categories/products
 
 ### Input 
     N/A
 
 ### Response
 
-All parentcategory as json Object
+All category as json Object
 
 # 2) Get all category
 
