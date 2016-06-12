@@ -142,7 +142,7 @@ This is used to delete any product of shobkichu.com you own using a HTTP based A
 ### Method
     DELETE
 ### URI
-    /product/{product_ID}
+    /products/{product_ID}
 
 ### Sample Response
 Following is a sample request of update product.
